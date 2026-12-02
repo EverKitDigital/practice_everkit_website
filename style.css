@@ -1,0 +1,32 @@
+body {
+    text-align: center;
+    margin: 0px;
+    background-color: white;
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+.background {
+    color: lightblue;
+    outline: 2px solid rgb(0, 0, 0);
+    padding: 5px 5px 40px 5px;
+    background-image: url("./Images/Glitchy\ Image\ GIF\ by\ dlareme.gif");
+}
+u {
+    text-underline-offset: 7px;
+}
+button {
+    border-radius: 5px;
+    width: 80px;
+    height: 40px;
+    font-size: 17px;
+    font-family: 'Courier New', Courier, monospace;
+    color: darkblue;
+    font-weight: bolder;
+    padding: 7px;
+    font-family: inherit;
+}
+h2 {
+    color: darkblue;
+}
